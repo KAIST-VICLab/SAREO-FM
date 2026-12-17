@@ -1,5 +1,5 @@
 <div align="center">
-<h2>SAREO-FM: Decoupled Semantic Supervision for SAR-EO Foundation Models</h2>
+<h2>[ICLR 2027] SAREO-FM: Decoupled Semantic Supervision for SAR-EO Foundation Models</h2>
 
 <div>
     <a href='https://jeonghyeokdo.github.io/' target='_blank'>Jeonghyeok Do</a><sup>1</sup>&nbsp;&nbsp;&nbsp;&nbsp;
@@ -18,7 +18,7 @@
         <a href="https://kaist-viclab.github.io/SAREO-FM_site/" target='_blank'>
         <img src="https://img.shields.io/badge/🏠-Project%20Page-blue">
         </a>
-        <img src="https://img.shields.io/badge/2026-arXiv-brightgreen">
+        <img src="https://img.shields.io/badge/2027-ICLR-brightgreen">
         <!-- ARXIV_BADGE_START --><a href="https://arxiv.org/abs/2610.09317" target="_blank"><img src="https://img.shields.io/badge/arXiv-2610.09317-b31b1b.svg" alt="arXiv"></a><!-- ARXIV_BADGE_END -->
         <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/KAIST-VICLab/SAREO-FM">
     </h4>
@@ -38,6 +38,7 @@ This repository is the official implementation of **"SAREO-FM: Decoupled Semanti
 ---
 
 ## 📧 News
+- **Dec 2026:** SAREO-FM accepted to ICLR 2027. :tada:
 - **Oct 2026:** This repository is created.
 
 ## 💡 Motivation
@@ -162,10 +163,10 @@ Please visit our [project page](https://kaist-viclab.github.io/SAREO-FM_site/) f
 ## 📑 Citation
 If you find SAREO-FM useful, please consider citing:
 ```BibTeX
-@article{do2026sareofm,
+@inproceedings{do2027sareofm,
   title={SAREO-FM: Decoupled Semantic Supervision for SAR-EO Foundation Models},
   author={Do, Jeonghyeok and Kim, Munchurl},
-  journal={arXiv preprint arXiv:2610.09317},
-  year={2026}
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027}
 }
 ```
