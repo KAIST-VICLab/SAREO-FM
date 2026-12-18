@@ -18,8 +18,13 @@
         <a href="https://kaist-viclab.github.io/SAREO-FM_site/" target='_blank'>
         <img src="https://img.shields.io/badge/🏠-Project%20Page-blue">
         </a>
+        <a href="https://openreview.net/forum?id=XD9uilvuGG" target='_blank'>
         <img src="https://img.shields.io/badge/2027-ICLR-brightgreen">
+        </a>
         <!-- ARXIV_BADGE_START --><a href="https://arxiv.org/abs/2610.09317" target="_blank"><img src="https://img.shields.io/badge/arXiv-2610.09317-b31b1b.svg" alt="arXiv"></a><!-- ARXIV_BADGE_END -->
+        <a href="https://youtu.be/1O4bcH6NaGI" target='_blank'>
+        <img src="https://img.shields.io/badge/Presentation-%23FF0000.svg?logo=YouTube&logoColor=white">
+        </a>
         <img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/KAIST-VICLab/SAREO-FM">
     </h4>
 </div>
